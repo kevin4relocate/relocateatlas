@@ -4,11 +4,13 @@
   "published": [
     "australia-verify-job-visa-sponsorship",
     "new-zealand-verify-job-visa-sponsorship",
-    "united-kingdom-verify-job-visa-sponsorship"
+    "united-kingdom-verify-job-visa-sponsorship",
+    "germany-verify-job-visa-sponsorship"
   ],
   "publishedAt": {
     "australia-verify-job-visa-sponsorship": "2026-11-20",
     "new-zealand-verify-job-visa-sponsorship": "2026-11-23",
-    "united-kingdom-verify-job-visa-sponsorship": "2026-11-26"
+    "united-kingdom-verify-job-visa-sponsorship": "2026-11-26",
+    "germany-verify-job-visa-sponsorship": "2026-11-29"
   }
 }
