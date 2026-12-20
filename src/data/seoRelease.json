@@ -10,7 +10,8 @@
     "singapore-verify-job-visa-sponsorship",
     "ireland-verify-job-visa-sponsorship",
     "netherlands-verify-job-visa-sponsorship",
-    "denmark-verify-job-visa-sponsorship"
+    "denmark-verify-job-visa-sponsorship",
+    "japan-verify-job-visa-sponsorship"
   ],
   "publishedAt": {
     "australia-verify-job-visa-sponsorship": "2026-11-20",
@@ -21,6 +22,7 @@
     "singapore-verify-job-visa-sponsorship": "2026-12-08",
     "ireland-verify-job-visa-sponsorship": "2026-12-11",
     "netherlands-verify-job-visa-sponsorship": "2026-12-14",
-    "denmark-verify-job-visa-sponsorship": "2026-12-17"
+    "denmark-verify-job-visa-sponsorship": "2026-12-17",
+    "japan-verify-job-visa-sponsorship": "2026-12-20"
   }
 }
