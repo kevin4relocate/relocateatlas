@@ -13,7 +13,8 @@
     "denmark-verify-job-visa-sponsorship",
     "japan-verify-job-visa-sponsorship",
     "sweden-verify-job-visa-sponsorship",
-    "finland-verify-job-visa-sponsorship"
+    "finland-verify-job-visa-sponsorship",
+    "portugal-verify-job-visa-sponsorship"
   ],
   "publishedAt": {
     "australia-verify-job-visa-sponsorship": "2026-11-20",
@@ -27,6 +28,7 @@
     "denmark-verify-job-visa-sponsorship": "2026-12-17",
     "japan-verify-job-visa-sponsorship": "2026-12-20",
     "sweden-verify-job-visa-sponsorship": "2026-12-23",
-    "finland-verify-job-visa-sponsorship": "2026-12-26"
+    "finland-verify-job-visa-sponsorship": "2026-12-26",
+    "portugal-verify-job-visa-sponsorship": "2026-12-29"
   }
 }
